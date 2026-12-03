@@ -65,7 +65,7 @@
 
 <br/>
 
-*🌸 Learning, experimenting, and building one project at a time. 🌸*
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=120&section=footer" width="100%" alt="footer" />
 
